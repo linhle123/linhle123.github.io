@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linh V. H. Le — A ledger of kernel-checked proofs</title>
+<meta name="description" content="An independent open-mathematics verification project producing Lean 4 proofs of open questions from recent peer-reviewed papers. Five results released open access, with notes, code and kernel checks.">
+<link rel="canonical" href="https://linhle123.github.io/">
+<meta name="author" content="Linh V. H. Le">
+<meta name="theme-color" content="#f6f3ec">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Linh V. H. Le">
+<meta property="og:url" content="https://linhle123.github.io/">
+<meta property="og:title" content="Linh V. H. Le — A ledger of kernel-checked proofs">
+<meta property="og:description" content="Kernel-checked Lean 4 proofs of open questions from recent peer-reviewed mathematics papers. Five open releases, nine formalizations merged upstream.">
+<meta property="og:image" content="https://linhle123.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Linh V. H. Le — Kernel-checked proofs of open questions.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Linh V. H. Le — A ledger of kernel-checked proofs">
+<meta name="twitter:description" content="Kernel-checked Lean 4 proofs of open questions from recent peer-reviewed mathematics papers.">
+<meta name="twitter:image" content="https://linhle123.github.io/og.png">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://linhle123.github.io/#person",
+      "name": "Linh V. H. Le",
+      "url": "https://linhle123.github.io/",
+      "email": "mailto:admin@kivansoftware.com",
+      "jobTitle": "Independent Researcher",
+      "description": "Software engineer and independent researcher building verified AI pipelines for open mathematics.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0009-0009-4743-5806"
+      },
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Kivan Software, LLC"
+      },
+      "sameAs": [
+        "https://github.com/linhle123",
+        "https://github.com/linh-math-proofs",
+        "https://orcid.org/0009-0009-4743-5806",
+        "https://hexagonmath.org/2612.00408v1"
+      ]
+    },
+    {
+      "@type": "ResearchProject",
+      "@id": "https://linhle123.github.io/#project",
+      "name": "Kernel-checked proofs of open questions",
+      "url": "https://linhle123.github.io/",
+      "description": "An independent open-mathematics verification project producing Lean 4 proofs of open questions from recent peer-reviewed papers, with cross-model review and author notification before release.",
+      "founder": { "@id": "https://linhle123.github.io/#person" },
+      "keywords": [
+        "Lean 4",
+        "formal verification",
+        "open problems",
+        "combinatorics",
+        "graph theory",
+        "computer algebra"
+      ],
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <a class="wordmark" href="#top">Linh V. H. Le</a>
+  <nav aria-label="Sections">
+    <a href="#proofs">Proofs</a>
+    <a href="#method">Method</a>
+    <a href="#artifacts">Artifacts</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <p class="topbar-note">Independent research</p>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>Open mathematics, formally verified</p>
+    <h1 id="hero-title">Kernel-checked proofs<br> of open questions.</h1>
+    <p class="lede">An independent open-mathematics verification project producing Lean&nbsp;4 proofs of open questions from recent peer-reviewed papers &mdash; each result checked by six Lean kernels, audited by a second model family, and sent to the source paper&rsquo;s authors before release.</p>
+    <p class="hero-meta">Est. November 2026 &middot; Los Angeles, California</p>
+  </section>
+
+  <section class="stats" aria-labelledby="stats-title">
+    <h2 class="visually-hidden" id="stats-title">Project totals</h2>
+    <dl class="stat-strip">
+      <div class="stat">
+        <dt>Open questions attempted</dt>
+        <dd>31</dd>
+      </div>
+      <div class="stat">
+        <dt>Lean-verified</dt>
+        <dd>22</dd>
+      </div>
+      <div class="stat">
+        <dt>Passed cross-model review</dt>
+        <dd>17</dd>
+      </div>
+      <div class="stat">
+        <dt>Author groups replied</dt>
+        <dd>10</dd>
+      </div>
+      <div class="stat">
+        <dt>Open releases</dt>
+        <dd>5</dd>
+      </div>
+      <div class="stat">
+        <dt>Lean Pool PRs merged<span class="stat-sub">9 formalizations</span></dt>
+        <dd>4</dd>
+      </div>
+    </dl>
+    <p class="stat-note">Counts as of 7 December 2026, from the attempt ledger. <em>Lean-verified</em> means the proof term was accepted by six independent Lean&nbsp;4 kernels using only the three standard axioms.</p>
+  </section>
+
+  <section class="section" id="proofs" aria-labelledby="proofs-title">
+    <header class="section-head">
+      <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>01 &mdash; Ledger</p>
+      <h2 id="proofs-title">Public proofs</h2>
+      <p class="section-intro">Five results released open access. Each row gives the source paper, the open note and the Lean&nbsp;4 development. Results also found by others are marked, with the prior work stated plainly.</p>
+    </header>
+
+    <ol class="ledger">
+
+      <li class="entry">
+        <div class="entry-side">
+          <span class="entry-index">01</span>
+          <span class="badge"><span class="dot" aria-hidden="true"></span>Lean 4</span>
+          <span class="entry-date">Nov 2026</span>
+        </div>
+        <div class="entry-body">
+          <h3>Flat rectangular numerical semigroup algebras</h3>
+          <p class="claim">Resolves both parts of Question&nbsp;4.13 of Huang and Jafari, with a self-contained proof and a Lean&nbsp;4 formalization.</p>
+          <p class="source">I-Chiau Huang &amp; Raheleh Jafari &middot; <em>J. Pure Appl. Algebra</em> 223(5), 2019 &middot; <a href="https://arxiv.org/abs/1808.10616">arXiv:1808.10616</a></p>
+        </div>
+        <div class="entry-links">
+          <a href="https://doi.org/10.5281/zenodo.24638181"><span>Note</span><span class="link-meta">Zenodo</span></a>
+          <a href="https://github.com/linh-math-proofs/huang-jafari-semigroup-algebras"><span>Code</span><span class="link-meta">GitHub</span></a>
+        </div>
+      </li>
+
+      <li class="entry">
+        <div class="entry-side">
+          <span class="entry-index">02</span>
+          <span class="badge"><span class="dot" aria-hidden="true"></span>Lean 4</span>
+          <span class="entry-date">Dec 2026</span>
+        </div>
+        <div class="entry-body">
+          <h3>Multithreshold graphs</h3>
+          <p class="claim">Resolves Open Questions 2, 3 and 4 of Puleo: continuum-many distinct <em>t</em>-threshold classes for 1&nbsp;&lt;&nbsp;<em>t</em>&nbsp;&lt;&nbsp;<em>t</em>&prime;, and explicit bipartite dominance graphs whose complements have threshold number 2 while requiring arbitrarily large edge-intersection threshold number.</p>
+          <p class="source">Michael Puleo &middot; <em>Graphs and Combinatorics</em> 36(3), 2020 &middot; <a href="https://arxiv.org/abs/1905.00099">arXiv:1905.00099</a></p>
+        </div>
+        <div class="entry-links">
+          <a href="https://doi.org/10.5281/zenodo.24813722"><span>Note</span><span class="link-meta">Zenodo</span></a>
+          <a href="https://github.com/linh-math-proofs/puleo-multithreshold-graphs"><span>Code</span><span class="link-meta">GitHub</span></a>
+        </div>
+      </li>
+
+      <li class="entry">
+        <div class="entry-side">
+          <span class="entry-index">03</span>
+          <span class="badge"><span class="dot" aria-hidden="true"></span>Lean 4</span>
+          <span class="entry-date">Dec 2026</span>
+        </div>
+        <div class="entry-body">
+          <h3>Generalized Petersen graphs</h3>
+          <p class="claim">Resolves Conjectures 3.18 and 4.1 of Garc&iacute;a-Marco and Knauer: rules out the remaining case of Lemma 3.17(e) for 2-generator Cayley monoid representations of <em>G</em>(<em>n</em>,<em>k</em>), and proves that every proper endomorphism image of a non-bipartite <em>G</em>(<em>n</em>,<em>k</em>) is a retract.</p>
+          <p class="source">Ignacio Garc&iacute;a-Marco &amp; Kolja Knauer &middot; <em>J. Algebraic Combinatorics</em> 59(2), 2024 &middot; <a href="https://arxiv.org/abs/2202.06785">arXiv:2202.06785</a></p>
+        </div>
+        <div class="entry-links">
+          <a href="https://doi.org/10.5281/zenodo.24814760"><span>Note</span><span class="link-meta">Zenodo</span></a>
+          <a href="https://github.com/linh-math-proofs/garcia-marco-knauer-generalized-petersen"><span>Code</span><span class="link-meta">GitHub</span></a>
+        </div>
+      </li>
+
+      <li class="entry">
+        <div class="entry-side">
+          <span class="entry-index">04</span>
+          <span class="badge"><span class="dot" aria-hidden="true"></span>Lean 4</span>
+          <span class="entry-date">Dec 2026</span>
+        </div>
+        <div class="entry-body">
+          <h3>Minimum Connectivity Requirement Satisfiability</h3>
+          <p class="claim">Answers the open question in Section&nbsp;5: every feasible instance of MinCRS on temporal graphs admits a simple minimum-label solution, proved by tree-list uncrossing.</p>
+          <p class="source">Bellitto, Bouton Popper, Cauvi, Escoffier &amp; Maistre Matus &middot; SAND 2026 &middot; <a href="https://arxiv.org/abs/2604.27227">arXiv:2604.27227</a></p>
+          <p class="prior"><span class="prior-label">Prior work</span>The source paper&rsquo;s authors had already solved this question at a summer workshop; their account appears in a forthcoming SAND&nbsp;2027 paper, and they welcomed citation of this independent Lean-verified proof.</p>
+        </div>
+        <div class="entry-links">
+          <a href="https://doi.org/10.5281/zenodo.24813600"><span>Note</span><span class="link-meta">Zenodo</span></a>
+          <a href="https://github.com/linh-math-proofs/bellitto-temporal-graphs-mincrs"><span>Code</span><span class="link-meta">GitHub</span></a>
+        </div>
+      </li>
+
+      <li class="entry">
+        <div class="entry-side">
+          <span class="entry-index">05</span>
+          <span class="badge"><span class="dot" aria-hidden="true"></span>Lean 4</span>
+          <span class="entry-date">Dec 2026</span>
+        </div>
+        <div class="entry-body">
+          <h3>Strongly common disjoint unions of cycles</h3>
+          <p class="claim">Answers Question&nbsp;8.2: the disjoint union of C<sub>4</sub> and any odd cycle C<sub><em>m</em></sub> (<em>m</em>&nbsp;&ge;&nbsp;9) is strongly common &mdash; the first non-bipartite strongly common graphs beyond odd cycles &mdash; by spectral calculus on graphon degree operators.</p>
+          <p class="source">Behague, Morrison &amp; Noel &middot; <em>SIAM J. Discrete Math.</em> 38(3), 2024 &middot; <a href="https://arxiv.org/abs/2307.03788">arXiv:2307.03788</a></p>
+          <p class="prior"><span class="prior-label">Prior work</span>Jonathan Noel had also posted AI-generated solutions on Proofs &amp; People (P000031, P000032). This Lean-verified proof is an independent formal record, not claimed as a first resolution.</p>
+        </div>
+        <div class="entry-links">
+          <a href="https://doi.org/10.5281/zenodo.24813721"><span>Note</span><span class="link-meta">Zenodo</span></a>
+          <a href="https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common"><span>Code</span><span class="link-meta">GitHub</span></a>
+          <a href="https://hexagonmath.org/2612.00408v1"><span>Record</span><span class="link-meta">Hexagon</span></a>
+        </div>
+      </li>
+
+    </ol>
+
+    <aside class="private" aria-labelledby="private-title">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>Held private</p>
+        <h3 id="private-title">Seventeen more, until their authors have seen them.</h3>
+      </div>
+      <div>
+        <p>Seventeen further verified results are withheld until the authors of their source papers have had a first look. Nothing is announced to a journal or a public archive before the people who posed the question know it has been answered.</p>
+        <p class="licenses">Open releases: notes CC&nbsp;BY&nbsp;4.0 &middot; code Apache&nbsp;2.0</p>
+      </div>
+    </aside>
+  </section>
+
+  <section class="section" id="method" aria-labelledby="method-title">
+    <header class="section-head">
+      <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>02 &mdash; Method</p>
+      <h2 id="method-title">How a result is checked</h2>
+      <p class="section-intro">A result is not counted because a model says it is proved. It is counted when a frozen statement survives formalization, a proof term is accepted by independent kernels, and a different model family has audited the statement against the paper.</p>
+    </header>
+
+    <ol class="steps">
+      <li class="step">
+        <span class="step-index">01</span>
+        <h3>Select and freeze</h3>
+        <p>A search across 14 live registries for prior solutions, then a frozen Lean&nbsp;4 statement with sanity lemmas that catch vacuous or weakened formalizations. A second model audits the statement.</p>
+      </li>
+      <li class="step">
+        <span class="step-index">02</span>
+        <h3>Prove and test</h3>
+        <p>Up to five rounds alternate model families over one notebook and a sandbox with Python, SageMath, SAT and SMT solvers. Two rounds are spent attacking hidden assumptions and hunting counterexamples.</p>
+      </li>
+      <li class="step">
+        <span class="step-index">03</span>
+        <h3>Check the kernel</h3>
+        <p>One model writes the Lean proof against the frozen statement, with one retry by the other family. The result counts only if the comparator accepts it on six kernels using the three standard axioms.</p>
+      </li>
+      <li class="step">
+        <span class="step-index">04</span>
+        <h3>Audit and notify</h3>
+        <p>A reviewer from the other model family compares the statement with the paper line by line and reruns the novelty search. The source authors hear first; release follows their reply.</p>
+      </li>
+    </ol>
+
+    <div class="method-note">
+      <p class="eyebrow">Failures, reported</p>
+      <p>Of 31 attempts, 8 ended in abstention and 1 was dropped when the novelty search found prior work. Two of the 22 verified results had public prior work the search missed; six in total had also been solved by others, privately or concurrently. Abstentions and prior-art misses are published with the successes, not subtracted from them.</p>
+    </div>
+  </section>
+
+  <section class="section" id="artifacts" aria-labelledby="artifacts-title">
+    <header class="section-head">
+      <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>03 &mdash; Artifacts</p>
+      <h2 id="artifacts-title">Upstream and open</h2>
+      <p class="section-intro">Nine formalizations merged into Lean Pool, the community catalogue of Lean&nbsp;4 formalizations, plus the accounts and identifiers behind the ledger.</p>
+    </header>
+
+    <div class="artifacts">
+      <div class="artifact-block">
+        <h3 class="block-title">Merged upstream <span class="block-count">4 PRs &middot; 9 formalizations</span></h3>
+        <ul class="pr-list">
+          <li>
+            <a href="https://github.com/LeanPool/lean-pool/pull/1159">
+              <span class="pr-num">#1159</span>
+              <span class="pr-title">Three combinatorics formalizations</span>
+              <span class="pr-meta">Merged 4 Dec 2026</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/LeanPool/lean-pool/pull/1160">
+              <span class="pr-num">#1160</span>
+              <span class="pr-title">Two algebra and combinatorics formalizations</span>
+              <span class="pr-meta">Merged 4 Dec 2026</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/LeanPool/lean-pool/pull/1172">
+              <span class="pr-num">#1172</span>
+              <span class="pr-title">2-CNF AtMostOne lower bound</span>
+              <span class="pr-meta">Merged 4 Dec 2026</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/LeanPool/lean-pool/pull/1193">
+              <span class="pr-num">#1193</span>
+              <span class="pr-title">Three combinatorics formalizations</span>
+              <span class="pr-meta">Merged 6 Dec 2026</span>
+            </a>
+          </li>
+        </ul>
+        <p class="block-foot"><a href="https://github.com/LeanPool/lean-pool">LeanPool/lean-pool</a> &middot; candidates catalogue</p>
+      </div>
+
+      <div class="artifact-block">
+        <h3 class="block-title">Elsewhere</h3>
+        <ul class="link-list">
+          <li>
+            <a href="https://github.com/linh-math-proofs">
+              <span class="link-name">GitHub</span>
+              <span class="link-value">linh-math-proofs</span>
+              <span class="link-desc">proof repositories</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/linhle123">
+              <span class="link-name">GitHub</span>
+              <span class="link-value">linhle123</span>
+              <span class="link-desc">personal account</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://orcid.org/0009-0009-4743-5806">
+              <span class="link-name">ORCID</span>
+              <span class="link-value">0009-0009-4743-5806</span>
+              <span class="link-desc">researcher record</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://hexagonmath.org/2612.00408v1">
+              <span class="link-name">Hexagon</span>
+              <span class="link-value">2612.00408v1</span>
+              <span class="link-desc">open proof record</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer" id="contact">
+  <div class="footer-main">
+    <div>
+      <p class="footer-name">Linh V. H. Le</p>
+      <p class="footer-role">Independent Researcher &middot; Kivan Software, LLC</p>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:admin@kivansoftware.com">admin@kivansoftware.com</a>
+      <a href="https://orcid.org/0009-0009-4743-5806">ORCID</a>
+      <a href="https://github.com/linhle123">GitHub</a>
+    </div>
+  </div>
+  <div class="footer-base">
+    <p>Last updated 7 December 2026</p>
+    <p>Typeset in Newsreader and IBM Plex Mono. No scripts, no trackers.</p>
+  </div>
+</footer>
+</body>
+</html>
