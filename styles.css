@@ -283,11 +283,12 @@ main {
   letter-spacing: 0.07em;
   text-transform: uppercase;
   color: var(--muted);
-  max-width: 15ch;
+  max-width: 17ch;
 }
 
 .stat-sub {
   display: block;
+  white-space: nowrap;
   margin-top: 0.45rem;
   font-size: 0.5625rem;
   font-weight: 400;
