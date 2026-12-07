@@ -777,7 +777,7 @@ main {
 
   .method-note { grid-template-columns: 1fr; gap: 0.7rem; }
 
-  .pr-list a { grid-template-columns: 3.5rem minmax(0, 1fr); }
+  .pr-list a { grid-template-columns: 3.5rem minmax(0, 1fr); row-gap: 0.3rem; }
   .pr-meta { grid-column: 2; }
 
   .footer-main { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
