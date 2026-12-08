@@ -28,7 +28,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=20261208c">
+<link rel="stylesheet" href="/styles.css?v=20261208d">
 
 <script type="application/ld+json">
 {
@@ -78,21 +78,24 @@
 
   <section class="hero" id="top" aria-labelledby="hero-title">
     <h1 id="hero-title">Unsolved problems from top math &amp; CS journals, machine-verified.</h1>
-    <p class="provenance"><span class="provenance-label">Open questions from</span>Oxford &middot; Cambridge &middot; Carnegie&nbsp;Mellon &middot; Tsinghua &middot; Sorbonne &middot; Technical&nbsp;University&nbsp;of&nbsp;Munich &middot; National&nbsp;University&nbsp;of&nbsp;Singapore &middot; University&nbsp;of&nbsp;Amsterdam &middot; University&nbsp;of&nbsp;Warwick</p>
-    <div class="validation" aria-label="Independent confirmation from original paper authors">
-      <p class="validation-label">Confirmed by original paper authors</p>
+    <p class="provenance"><span class="provenance-label">Open questions from</span>Oxford &middot; Cambridge &middot; EPFL &middot; University&nbsp;College&nbsp;London &middot; Carnegie&nbsp;Mellon &middot; Tsinghua &middot; Sorbonne &middot; Technical&nbsp;University&nbsp;of&nbsp;Munich &middot; National&nbsp;University&nbsp;of&nbsp;Singapore &middot; University&nbsp;of&nbsp;Amsterdam</p>
+    <div class="validation" aria-label="Co-authorship offers and direct author confirmations">
+      <p class="validation-label">Co-authorship offers &amp; direct author confirmations</p>
       <ul class="validation-grid">
-        <li class="validation-item">
-          <span class="validation-inst">Warsaw University of Technology</span>
-          <span class="validation-note">Endorsed for arXiv Combinatorics after reviewing our counterexample.</span>
+        <li class="validation-item validation-item--primary">
+          <span class="validation-kicker">Co-authorship offer</span>
+          <span class="validation-inst">Oxford &middot; UCL &middot; EPFL</span>
+          <span class="validation-note">Cambridge-trained <em>Combinatorica</em> authors (including a 2025 European Prize in Combinatorics winner trained under a Fields Medalist) offered co-authorship.</span>
         </li>
         <li class="validation-item">
-          <span class="validation-inst">Bar-Ilan University</span>
-          <span class="validation-note">Written sign-off confirming proof correctness.</span>
+          <span class="validation-kicker">arXiv endorsement</span>
+          <span class="validation-inst">Graphs &amp; Combinatorics Editor</span>
+          <span class="validation-note"><em>SIAM J. Comput.</em> author reviewed my work and endorsed me to submit to arXiv Combinatorics.</span>
         </li>
         <li class="validation-item">
-          <span class="validation-inst">Sorbonne University</span>
-          <span class="validation-note">Offered to cite our independent Lean&nbsp;4 proof.</span>
+          <span class="validation-kicker">Written confirmation</span>
+          <span class="validation-inst">Israel Academy Adams Fellow</span>
+          <span class="validation-note"><em>Israel J. Math.</em> author confirmed proof correctness in writing.</span>
         </li>
       </ul>
     </div>
@@ -107,6 +110,27 @@
     </header>
 
     <ol class="highlights-list">
+      <li class="highlight highlight--featured" id="p01">
+        <span class="highlight-num" aria-hidden="true"></span>
+        <div class="highlight-head">
+          <h3 class="highlight-title">Ordered Ramsey numbers of powers of paths are nearly quadratic<sup class="title-star" aria-hidden="true">*</sup></h3>
+          <span class="highlight-meta">Combinatorica (Premier Combinatorics Journal) &middot; Oxford, UCL &amp; EPFL &middot; Lean&nbsp;4</span>
+        </div>
+        <span class="entry-actions">
+          <a href="/overviews/girao-janzer-janzer-2401-02360-p41.pdf" aria-label="1-page summary: girao-janzer-janzer-2401-02360-p41 (PDF)">Summary</a>
+          <a href="https://doi.org/10.5281/zenodo.24962951" aria-label="Full paper: girao-janzer-janzer-2401-02360-p41 (Zenodo)">Paper</a>
+          <a href="https://github.com/linh-math-proofs/girao-janzer-janzer-2401-02360-p41" aria-label="Code: girao-janzer-janzer-2401-02360-p41 (GitHub)">Code</a>
+        </span>
+        <div class="highlight-body">
+          <p class="highlight-why">For a decade, upper bounds on ordered Ramsey numbers for powers of paths crept down from exponent 129<em>t</em>, to 4<em>t</em>&nbsp;&minus;&nbsp;2, to 4, leaving an open gap above the quadratic lower bound of 2. I close that gap to the optimal quadratic exponent using only elementary counting, replacing equal-half splitting with an unbalanced recursion.</p>
+          <p class="highlight-source">Problem 4.1 of A. Gir&atilde;o (UCL), B. Janzer (Oxford) &amp; O. Janzer (EPFL) &middot; <em>Combinatorica</em> (2026) &middot; <a href="https://arxiv.org/abs/2401.02360">arXiv:2401.02360</a></p>
+        </div>
+        <aside class="margin-note margin-note--accent" aria-label="Author status">
+          <span class="margin-note-kicker">* Co-authorship offer</span>
+          <span class="margin-note-text">Cambridge-trained authors at Oxford, UCL &amp; EPFL (2025 European Prize in Combinatorics; Fields Medalist lineage) offered co-authorship.</span>
+        </aside>
+      </li>
+
       <li class="highlight" id="p23">
         <span class="highlight-num" aria-hidden="true"></span>
         <div class="highlight-head">
@@ -119,7 +143,7 @@
           <a href="https://github.com/linh-math-proofs/boocher-huang-wolf-2512-24320-q7" aria-label="Code: boocher-huang-wolf-2512-24320-q7 (GitHub)">Code</a>
         </span>
         <div class="highlight-body">
-          <p class="highlight-why">In codimension 3, infinitely many primitive degree sequences break the binomial rank bound for pure Betti vectors, and the authors asked whether the same infinitude holds in every higher codimension. We prove the answer flips to finite at codimension 4: every exception sits on one of twelve cubic or K3 surfaces of log general type, and an explicit blow-up resolution, Lang&ndash;Vojta finiteness, and a Klein-4 tacnode obstruction eliminate all infinite families (verified in exact rational arithmetic).</p>
+          <p class="highlight-why">In codimension 3, infinitely many primitive degree sequences break the binomial rank bound for pure Betti vectors, and the authors asked whether the same infinitude holds in every higher codimension. I prove the answer flips to finite at codimension 4: every exception sits on one of twelve cubic or K3 surfaces of log general type, and an explicit blow-up resolution, Lang&ndash;Vojta finiteness, and a Klein-4 tacnode obstruction eliminate all infinite families (verified in exact rational arithmetic).</p>
           <p class="highlight-source">Question 7 of A. Boocher, N. Huang &amp; H. Wolf (University of San Diego, 2025) &middot; <a href="https://arxiv.org/abs/2512.24320">arXiv:2512.24320</a></p>
         </div>
       </li>
@@ -136,25 +160,8 @@
           <a href="https://github.com/linh-math-proofs/bradleywilliams-cameron-hubicka-konecny-2311-07995-q420" aria-label="Code: bradleywilliams-cameron-hubicka-konecny-2311-07995-q420 (GitHub)">Code</a>
         </span>
         <div class="highlight-body">
-          <p class="highlight-why">Every finite graph embeds into a larger host graph extending all of its partial symmetries, and it was open whether preserving the graph&rsquo;s full symmetry group as a coherent subgroup ever forces a strictly larger host. For a 10-vertex blow-up of the 5-cycle, we prove the unique smallest host is the 100-vertex sporadic Higman&ndash;Sims graph, where every lift of the global twin-swap involution has order 4 rather than 2&mdash;settling Question 4.20 (and hence Question 4.18) via 158 exact GAP/SageMath certificates.</p>
+          <p class="highlight-why">Every finite graph embeds into a larger host graph extending all of its partial symmetries, and it was open whether preserving the graph&rsquo;s full symmetry group as a coherent subgroup ever forces a strictly larger host. For a 10-vertex blow-up of the 5-cycle, I prove the unique smallest host is the 100-vertex sporadic Higman&ndash;Sims graph, where every lift of the global twin-swap involution has order 4 rather than 2, settling Question 4.20 (and hence Question 4.18) via 158 exact GAP/SageMath certificates.</p>
           <p class="highlight-source">Question 4.20 of D. Bradley-Williams (CTU Prague), P. J. Cameron (University of St Andrews), J. Hubi&#269;ka (Charles University) &amp; M. Kone&#269;n&yacute; (TU Dresden) &middot; <em>J. Combin. Theory Ser. B</em> (2025) &middot; <a href="https://arxiv.org/abs/2311.07995">arXiv:2311.07995</a></p>
-        </div>
-      </li>
-
-      <li class="highlight" id="p01">
-        <span class="highlight-num" aria-hidden="true"></span>
-        <div class="highlight-head">
-          <h3 class="highlight-title">Ordered Ramsey numbers of powers of paths are nearly quadratic</h3>
-          <span class="highlight-meta">Combinatorica (Flagship Springer Journal) &middot; University of Oxford &amp; University of Cambridge &middot; Lean 4</span>
-        </div>
-        <span class="entry-actions">
-          <a href="/overviews/girao-janzer-janzer-2401-02360-p41.pdf" aria-label="1-page summary: girao-janzer-janzer-2401-02360-p41 (PDF)">Summary</a>
-          <a href="https://doi.org/10.5281/zenodo.24962951" aria-label="Full paper: girao-janzer-janzer-2401-02360-p41 (Zenodo)">Paper</a>
-          <a href="https://github.com/linh-math-proofs/girao-janzer-janzer-2401-02360-p41" aria-label="Code: girao-janzer-janzer-2401-02360-p41 (GitHub)">Code</a>
-        </span>
-        <div class="highlight-body">
-          <p class="highlight-why">For a decade, upper bounds on ordered Ramsey numbers for powers of paths crept down from exponent 129<em>t</em>, to 4<em>t</em>&nbsp;&minus;&nbsp;2, to 4, leaving an open gap above the quadratic lower bound of 2. We close that gap to the optimal quadratic exponent using only elementary counting, replacing equal-half splitting with an unbalanced recursion.</p>
-          <p class="highlight-source">Problem 4.1 of A. Gir&atilde;o (Oxford), B. Janzer (Oxford) &amp; O. Janzer (Cambridge) &middot; <em>Combinatorica</em> (2026) &middot; <a href="https://arxiv.org/abs/2401.02360">arXiv:2401.02360</a></p>
         </div>
       </li>
 
@@ -170,7 +177,7 @@
           <a href="https://github.com/linh-math-proofs/muzychuk-ponomarenko-yip-2612-04430-sec1" aria-label="Code: muzychuk-ponomarenko-yip-2612-04430-sec1 (GitHub)">Code</a>
         </span>
         <div class="highlight-body">
-          <p class="highlight-why">Graph isomorphism is notoriously hard on strongly regular graphs, and earlier work only handled &ldquo;almost all&rdquo; direction graphs or fixed finite-field degrees. We answer the paper&rsquo;s central opening question for every direction graph over every finite field, giving a single polynomial-time algorithm whose exponent no longer grows with field degree.</p>
+          <p class="highlight-why">Graph isomorphism is notoriously hard on strongly regular graphs, and earlier work only handled &ldquo;almost all&rdquo; direction graphs or fixed finite-field degrees. I answer the paper&rsquo;s central opening question for every direction graph over every finite field, giving a single polynomial-time algorithm whose exponent no longer grows with field degree.</p>
           <p class="highlight-source">Section 1 of M. Muzychuk (Ben-Gurion University), I. Ponomarenko (Steklov Institute) &amp; C. H. Yip (HKUST) (2026) &middot; <a href="https://arxiv.org/abs/2612.04430">arXiv:2612.04430</a></p>
         </div>
       </li>
@@ -187,7 +194,7 @@
           <a href="https://github.com/linh-math-proofs/fabian-morris-szabo-2311-18786-c83" aria-label="Code: fabian-morris-szabo-2311-18786-c83 (GitHub)">Code</a>
         </span>
         <div class="highlight-body">
-          <p class="highlight-why">In graph bootstrap percolation, missing edges keep turning on whenever they complete a fixed tree pattern; the authors proved a quadratic time ceiling and conjectured the worst case was linear. We disprove the linear conjecture and prove the true worst-case scaling is quadratic by wiring a Chinese Remainder Theorem clock inside a tree.</p>
+          <p class="highlight-why">In graph bootstrap percolation, missing edges keep turning on whenever they complete a fixed tree pattern; the authors proved a quadratic time ceiling and conjectured the worst case was linear. I disprove the linear conjecture and prove the true worst-case scaling is quadratic by wiring a Chinese Remainder Theorem clock inside a tree.</p>
           <p class="highlight-source">Conjecture 8.3 of D. Fabian (University of Ulm), P. Morris (Polytechnic University of Catalonia) &amp; T. Szab&oacute; (Free University of Berlin) &middot; <em>J. Combin. Theory Ser. B</em> (2025) &middot; <a href="https://arxiv.org/abs/2311.18786">arXiv:2311.18786</a></p>
         </div>
       </li>
@@ -204,7 +211,7 @@
           <a href="https://github.com/linh-math-proofs/lutfalla-2505-05426-c1" aria-label="Code: lutfalla-2505-05426-c1 (GitHub)">Code</a>
         </span>
         <div class="highlight-body">
-          <p class="highlight-why">A widely expected dichotomy predicted that generalized Langton&rsquo;s ants either revisit no square infinitely often or eventually revisit every square of the infinite grid. We refute that dichotomy&mdash;even for the original two-state Langton&rsquo;s ant&mdash;by building a growing two-sided shuttle that sweeps back and forth inside a 2-to-4-row strip forever.</p>
+          <p class="highlight-why">A widely expected dichotomy predicted that generalized Langton&rsquo;s ants either revisit no square infinitely often or eventually revisit every square of the infinite grid. I refute that dichotomy, even for the original two-state Langton&rsquo;s ant, by building a growing two-sided shuttle that sweeps back and forth inside a 2-to-4-row strip forever.</p>
           <p class="highlight-source">Conjecture 1 of V. Lutfalla (Aix-Marseille University, 2025) &middot; <a href="https://arxiv.org/abs/2505.05426">arXiv:2505.05426</a></p>
         </div>
       </li>
@@ -221,7 +228,7 @@
           <a href="https://github.com/linh-math-proofs/dong-frank-peters-suksompong-2504-15157-oq55" aria-label="Code: dong-frank-peters-suksompong-2504-15157-oq55 (GitHub)">Code</a>
         </span>
         <div class="highlight-body">
-          <p class="highlight-why">Even when voters and candidates all sit along a single political line, it was open whether you can always move between two proportionally fair committees one seat at a time without losing fairness in between. We construct an explicit 84-voter, 26-candidate election with an isolated fair committee from which every single-seat swap breaks fairness.</p>
+          <p class="highlight-why">Even when voters and candidates all sit along a single political line, it was open whether you can always move between two proportionally fair committees one seat at a time without losing fairness in between. I construct an explicit 84-voter, 26-candidate election with an isolated fair committee from which every single-seat swap breaks fairness.</p>
           <p class="highlight-source">Open Question 5.5 of C. Dong &amp; F. Frank (Technical University of Munich), J. Peters &amp; W. Suksompong (National University of Singapore) &middot; AAAI 2026 &middot; <a href="https://arxiv.org/abs/2504.15157">arXiv:2504.15157</a></p>
         </div>
       </li>
@@ -331,7 +338,7 @@
           <summary class="entry-summary">
             <span class="entry-num" aria-hidden="true"></span>
             <span class="entry-main">
-              <span class="entry-title">Direct products of incomparable indecomposable cores need not be cores</span>
+              <span class="entry-title">Direct products of incomparable indecomposable cores need not be cores<sup class="title-star" aria-hidden="true">*</sup></span>
               <span class="entry-meta">SIAM J. Comput. (Flagship CS Theory Journal) &middot; Warsaw University of Technology &middot; <span class="meta-disproved">Counterexample</span></span>
             </span>
             <span class="entry-actions">
@@ -342,10 +349,14 @@
             <span class="entry-toggle" aria-hidden="true"></span>
           </summary>
           <div class="entry-drawer">
-            <p class="claim">It was conjectured in the area of graph-matching complexity that the product of two irreducible graphs stays irreducible. We present a 34-node counterexample whose product with a triangle collapses from 102 to 33 nodes.</p>
+            <p class="claim">It was conjectured in the area of graph-matching complexity that the product of two irreducible graphs stays irreducible. I present a 34-node counterexample whose product with a triangle collapses from 102 to 33 nodes.</p>
             <p class="source">Conjecture 3 of K. Okrasa &amp; P. Rz&#261;&#380;ewski (Warsaw University of Technology &amp; University of Warsaw) &middot; <em>SIAM J. Comput.</em> (2021) &middot; <a href="https://arxiv.org/abs/1906.08371">arXiv:1906.08371</a></p>
           </div>
         </details>
+        <aside class="margin-note" aria-label="Author confirmation">
+          <span class="margin-note-kicker">* arXiv endorsement</span>
+          <span class="margin-note-text">Graphs &amp; Combinatorics editor reviewed my work and endorsed arXiv Combinatorics.</span>
+        </aside>
       </li>
 
       <li class="entry" id="p11">
@@ -530,7 +541,7 @@
           <summary class="entry-summary">
             <span class="entry-num" aria-hidden="true"></span>
             <span class="entry-main">
-              <span class="entry-title">Extremal uniform (<em>&ell;</em><sub>1</sub>, <em>&ell;</em><sub>2</sub>)-intersecting families satisfy <em>&ell;</em><sub>1</sub>&nbsp;=&nbsp;<em>&ell;</em><sub>2</sub> for <em>n</em>&nbsp;&ne;&nbsp;5</span>
+              <span class="entry-title">Extremal uniform (<em>&ell;</em><sub>1</sub>, <em>&ell;</em><sub>2</sub>)-intersecting families satisfy <em>&ell;</em><sub>1</sub>&nbsp;=&nbsp;<em>&ell;</em><sub>2</sub> for <em>n</em>&nbsp;&ne;&nbsp;5<sup class="title-star" aria-hidden="true">*</sup></span>
               <span class="entry-meta">Israel J. Math. (Top-Tier Pure Math Journal) &middot; Bar-Ilan University</span>
             </span>
             <span class="entry-actions">
@@ -541,10 +552,14 @@
             <span class="entry-toggle" aria-hidden="true"></span>
           </summary>
           <div class="entry-drawer">
-            <p class="claim">Given a family of fixed size subsets, and a set of forbidden intersections, how large can the family be? We show that apart from one 5-element exception, maximally large families cannot have unequal forbidden overlaps.</p>
+            <p class="claim">Given a family of fixed size subsets, and a set of forbidden intersections, how large can the family be? I show that apart from one 5-element exception, maximally large families cannot have unequal forbidden overlaps.</p>
             <p class="source">Question 5.1 of Avichai Marmor (Bar-Ilan University) &middot; <em>Israel J. Math.</em> (2025) &middot; <a href="https://arxiv.org/abs/2210.11858">arXiv:2210.11858</a></p>
           </div>
         </details>
+        <aside class="margin-note" aria-label="Author confirmation">
+          <span class="margin-note-kicker">* Written confirmation</span>
+          <span class="margin-note-text">Israel Academy Adams Fellow confirmed proof correctness in writing.</span>
+        </aside>
       </li>
 
       <li class="entry" id="p20">
@@ -552,7 +567,7 @@
           <summary class="entry-summary">
             <span class="entry-num" aria-hidden="true"></span>
             <span class="entry-main">
-              <span class="entry-title">Every MinCRS instance on temporal graphs admits a simple optimal schedule</span>
+              <span class="entry-title">Every MinCRS instance on temporal graphs admits a simple optimal schedule<sup class="title-star" aria-hidden="true">*</sup></span>
               <span class="entry-meta">Dynamic Networks &middot; Sorbonne University &amp; &Eacute;cole Normale Sup&eacute;rieure de Lyon</span>
             </span>
             <span class="entry-actions">
@@ -563,11 +578,15 @@
             <span class="entry-toggle" aria-hidden="true"></span>
           </summary>
           <div class="entry-drawer">
-            <p class="claim">Satellite, mobile phone, and drone networks consist of time-varying links. We prove that the cheapest schedule connecting all required pairs never needs to activate any link twice.</p>
+            <p class="claim">Satellite, mobile phone, and drone networks consist of time-varying links. I prove that the cheapest schedule connecting all required pairs never needs to activate any link twice.</p>
             <p class="source">Section 5 of Bellitto, Bouton Popper, Cauvi, Escoffier &amp; Maistre-Matus (Sorbonne University &amp; &Eacute;cole Normale Sup&eacute;rieure de Lyon) &middot; SAND 2026 &middot; <a href="https://arxiv.org/abs/2604.27227">arXiv:2604.27227</a></p>
             <p class="prior"><span class="prior-label">Related</span>Independent Lean proof; the authors also proved this independently.</p>
           </div>
         </details>
+        <aside class="margin-note" aria-label="Author confirmation">
+          <span class="margin-note-kicker">* Citation offer</span>
+          <span class="margin-note-text">Sorbonne University author offered to cite my Lean 4 proof.</span>
+        </aside>
       </li>
 
       <li class="entry" id="p21">
