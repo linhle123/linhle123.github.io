@@ -314,6 +314,11 @@ main {
   color: var(--muted);
 }
 
+.meta-disproved {
+  color: var(--accent);
+  font-weight: 500;
+}
+
 .entry-actions {
   display: inline-flex;
   align-items: baseline;
@@ -403,37 +408,6 @@ main {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent);
-}
-
-.drawer-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1.25rem;
-  margin-top: 0.7rem;
-  padding-left: 0.85rem;
-}
-
-.drawer-links a {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0.4rem;
-  font-family: var(--mono);
-  font-size: 0.6875rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  text-decoration: none;
-  border-bottom: 1px solid var(--rule-strong);
-  padding-bottom: 0.15rem;
-}
-.drawer-links a:hover {
-  border-bottom-color: var(--accent);
-  color: var(--accent);
-}
-
-.link-meta {
-  font-size: 0.5625rem;
-  letter-spacing: 0.04em;
-  color: var(--faint);
 }
 
 /* ---------- footer ---------- */
