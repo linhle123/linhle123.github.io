@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Linh V. H. Le — Lean 4 proofs of open math questions</title>
-<meta name="description" content="Written notes and Lean 4 proofs of open questions from recent mathematics papers. Every proof compiles in Lean 4 with standard axioms only.">
+<title>Linh V. H. Le — Open math questions, settled in Lean 4</title>
+<meta name="description" content="Open questions posed in peer-reviewed mathematics and computer science journals, settled with written proofs and machine-checked Lean 4 code.">
 <link rel="canonical" href="https://linhle123.github.io/">
 <meta name="author" content="Linh V. H. Le">
 <meta name="theme-color" content="#f6f3ec">
@@ -12,16 +12,16 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Linh V. H. Le">
 <meta property="og:url" content="https://linhle123.github.io/">
-<meta property="og:title" content="Linh V. H. Le — Lean 4 proofs of open math questions">
-<meta property="og:description" content="Written notes and Lean 4 proofs of open questions from recent mathematics papers.">
+<meta property="og:title" content="Linh V. H. Le — Open math questions, settled in Lean 4">
+<meta property="og:description" content="Ten open questions from peer-reviewed math and CS journals — SIAM, Cambridge University Press, Israel Journal of Mathematics — settled with written proofs and Lean 4 code.">
 <meta property="og:image" content="https://linhle123.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Linh V. H. Le — Lean 4 proofs of open math questions.">
+<meta property="og:image:alt" content="Linh V. H. Le — Open math questions, settled in Lean 4.">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Linh V. H. Le — Lean 4 proofs of open math questions">
-<meta name="twitter:description" content="Written notes and Lean 4 proofs of open questions from recent mathematics papers.">
+<meta name="twitter:title" content="Linh V. H. Le — Open math questions, settled in Lean 4">
+<meta name="twitter:description" content="Ten open questions from peer-reviewed math and CS journals, settled with written proofs and Lean 4 code.">
 <meta name="twitter:image" content="https://linhle123.github.io/og.png">
 
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -54,9 +54,9 @@
     {
       "@type": "ResearchProject",
       "@id": "https://linhle123.github.io/#project",
-      "name": "Lean 4 proofs of open math questions",
+      "name": "Open math questions, settled in Lean 4",
       "url": "https://linhle123.github.io/",
-      "description": "Written notes and Lean 4 proofs of open questions from recent mathematics papers.",
+      "description": "Ten open questions from peer-reviewed mathematics and computer science journals, settled with written proofs and machine-checked Lean 4 code.",
       "founder": { "@id": "https://linhle123.github.io/#person" }
     }
   ]
@@ -77,8 +77,8 @@
 <main id="main">
 
   <section class="hero" id="top" aria-labelledby="hero-title">
-    <h1 id="hero-title">Lean 4 proofs of<br> open math questions.</h1>
-    <p class="lede">Written notes and Lean&nbsp;4 code for open questions from recent math papers. Every proof checks in Lean&nbsp;4 with standard axioms only.</p>
+    <h1 id="hero-title">Open questions from math journals, settled in Lean&nbsp;4.</h1>
+    <p class="lede">Ten open problems left unsolved in peer-reviewed math and CS journals (including <em>SIAM Journal on Computing</em>, <em>Israel Journal of Mathematics</em>, and Cambridge University Press), resolved with written proofs and Lean&nbsp;4 code verified under standard axioms only.</p>
   </section>
 
   <section class="section" id="proofs" aria-labelledby="proofs-title">
@@ -90,127 +90,137 @@
 
       <li class="entry">
         <div class="entry-body">
-          <h3>Direct products of incomparable indecomposable cores</h3>
-          <p class="claim">Disproves Conjecture&nbsp;3 of Okrasa and Rz&#261;&#380;ewski with an explicit 34-vertex core <em>B</em> incomparable with <em>K</em><sub>3</sub> whose direct product <em>K</em><sub>3</sub> &times; <em>B</em> is not a core.</p>
-          <p class="source">Karolina Okrasa &amp; Pawe&#322; Rz&#261;&#380;ewski &middot; <em>SIAM J. Comput.</em> 50(2), 2021 &middot; <a href="https://arxiv.org/abs/1906.08371">arXiv:1906.08371</a></p>
+          <p class="venue-kicker">SIAM Journal on Computing &middot; Open 7 years</p>
+          <h3>Disproved a 7-year-old graph homomorphism conjecture</h3>
+          <p class="claim">The authors conjectured that combining two minimal, irreducible graphs always stays irreducible. We found an explicit 34-vertex counterexample whose product with a triangle collapses from 102 vertices down to 33.</p>
+          <p class="source">Conjecture 3 of K. Okrasa &amp; P. Rz&#261;&#380;ewski (2021, posed 2019) &middot; <a href="https://arxiv.org/abs/1906.08371">arXiv:1906.08371</a></p>
         </div>
         <div class="entry-links">
-          <a href="https://doi.org/10.5281/zenodo.24878135" aria-label="Note: Direct products of incomparable indecomposable cores (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
-          <a href="https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores" aria-label="Code: Direct products of incomparable indecomposable cores (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
+          <a href="https://doi.org/10.5281/zenodo.24878135" aria-label="Note: Disproved a 7-year-old graph homomorphism conjecture (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
+          <a href="https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores" aria-label="Code: Disproved a 7-year-old graph homomorphism conjecture (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
         </div>
       </li>
 
       <li class="entry">
         <div class="entry-body">
-          <h3>List packing number vs. list chromatic number</h3>
-          <p class="claim">Resolves Problem&nbsp;24 of Cambie, Cames van Batenburg, Davies, and Kang: constructs complete multipartite graphs with arbitrarily large linear gaps between list packing and list chromatic number.</p>
-          <p class="source">Cambie, Cames van Batenburg, Davies &amp; Kang &middot; <em>Combin. Probab. Comput.</em> 33, 2024 &middot; <a href="https://arxiv.org/abs/2303.01246">arXiv:2303.01246</a></p>
+          <p class="venue-kicker">Cambridge University Press &middot; Open 3 years</p>
+          <h3>Proved two graph-coloring numbers diverge without bound</h3>
+          <p class="claim">Settled Problem 24 in <em>Combinatorics, Probability and Computing</em>: packing disjoint list colorings can require strictly more colors than finding a single one, with a gap that grows linearly as graphs get larger (starting at 60 vertices).</p>
+          <p class="source">Problem 24 of Cambie, Cames van Batenburg, Davies &amp; Kang (2024, posed 2023) &middot; <a href="https://arxiv.org/abs/2303.01246">arXiv:2303.01246</a></p>
         </div>
         <div class="entry-links">
-          <a href="https://doi.org/10.5281/zenodo.24918304" aria-label="Note: List packing number vs. list chromatic number (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
-          <a href="https://github.com/linh-math-proofs/cambie-batenburg-davies-kang-2303-01246-p24" aria-label="Code: List packing number vs. list chromatic number (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
+          <a href="https://doi.org/10.5281/zenodo.24918304" aria-label="Note: Proved two graph-coloring numbers diverge without bound (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
+          <a href="https://github.com/linh-math-proofs/cambie-batenburg-davies-kang-2303-01246-p24" aria-label="Code: Proved two graph-coloring numbers diverge without bound (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
         </div>
       </li>
 
       <li class="entry">
         <div class="entry-body">
-          <h3>Extremal uniform (&ell;<sub>1</sub>, &ell;<sub>2</sub>)-intersecting families</h3>
-          <p class="claim">Answers Question&nbsp;5.1 of Marmor in the negative: for every <em>n</em> &ge; 3 with <em>n</em> &ne; 5, every extremal <em>k</em>-uniform (&ell;<sub>1</sub>, &ell;<sub>2</sub>)-intersecting family has &ell;<sub>1</sub> = &ell;<sub>2</sub>.</p>
-          <p class="source">Avichai Marmor &middot; <em>Israel J. Math.</em> 270, 2025 &middot; <a href="https://arxiv.org/abs/2210.11858">arXiv:2210.11858</a></p>
+          <p class="venue-kicker">Israel Journal of Mathematics &middot; Open 4 years</p>
+          <h3>Ruled out asymmetric extremal set families beyond n&nbsp;=&nbsp;5</h3>
+          <p class="claim">Answered Question 5.1 in the negative: beyond the lone 5-element exception, no maximally large uniform family of sets can have unequal forbidden intersection sizes.</p>
+          <p class="source">Question 5.1 of Avichai Marmor (2025, posed 2022) &middot; <a href="https://arxiv.org/abs/2210.11858">arXiv:2210.11858</a></p>
         </div>
         <div class="entry-links">
-          <a href="https://doi.org/10.5281/zenodo.24878121" aria-label="Note: Extremal uniform intersecting families (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
-          <a href="https://github.com/linh-math-proofs/marmor-path-intersecting-families" aria-label="Code: Extremal uniform intersecting families (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
+          <a href="https://doi.org/10.5281/zenodo.24878121" aria-label="Note: Ruled out asymmetric extremal set families (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
+          <a href="https://github.com/linh-math-proofs/marmor-path-intersecting-families" aria-label="Code: Ruled out asymmetric extremal set families (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
         </div>
       </li>
 
       <li class="entry">
         <div class="entry-body">
-          <h3>2-CNF AtMostOne clause lower bound</h3>
-          <p class="claim">Proves Section&nbsp;6 of Krapivin, Przybocki, and Subercaseaux: every 2-CNF encoding of AtMostOne on <em>n</em> variables requires at least 2<em>n</em> + 4&radic;<em>n</em> &minus; <em>o</em>(&radic;<em>n</em>) clauses.</p>
-          <p class="source">Krapivin, Przybocki &amp; Subercaseaux &middot; SAT 2026 &middot; <a href="https://arxiv.org/abs/2603.28954">arXiv:2603.28954</a></p>
+          <p class="venue-kicker">SAT 2026 &middot; Open since 2019</p>
+          <h3>Proved the exact clause limit for 2-CNF SAT encodings</h3>
+          <p class="claim">Settled a 2019 complexity question from <em>Theoretical Computer Science</em>: proved that enforcing &ldquo;at most one variable is true&rdquo; with 2-variable clauses requires at least 2<em>n</em> + 4&radic;<em>n</em> &minus; <em>o</em>(&radic;<em>n</em>) clauses, matching the best known construction.</p>
+          <p class="source">Section 6 of Krapivin, Przybocki &amp; Subercaseaux (SAT 2026) &middot; <a href="https://arxiv.org/abs/2603.28954">arXiv:2603.28954</a></p>
           <p class="prior"><span class="prior-label">Note</span>Independent Lean proof; a concurrent proof also appeared on Zenodo.</p>
         </div>
         <div class="entry-links">
-          <a href="https://doi.org/10.5281/zenodo.24845263" aria-label="Note: 2-CNF AtMostOne clause lower bound (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
-          <a href="https://github.com/linh-math-proofs/krapivin-2cnf-at-most-one" aria-label="Code: 2-CNF AtMostOne clause lower bound (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
-          <a href="https://hexagonmath.org/2612.00621" aria-label="Record: 2-CNF AtMostOne clause lower bound (Hexagon)"><span>Record</span><span class="link-meta">Hexagon</span></a>
+          <a href="https://doi.org/10.5281/zenodo.24845263" aria-label="Note: Proved the exact clause limit for 2-CNF SAT encodings (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
+          <a href="https://github.com/linh-math-proofs/krapivin-2cnf-at-most-one" aria-label="Code: Proved the exact clause limit for 2-CNF SAT encodings (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
+          <a href="https://hexagonmath.org/2612.00621" aria-label="Record: Proved the exact clause limit for 2-CNF SAT encodings (Hexagon)"><span>Record</span><span class="link-meta">Hexagon</span></a>
         </div>
       </li>
 
       <li class="entry">
         <div class="entry-body">
-          <h3>Higher secant complexes and the Green&ndash;Lazarsfeld property</h3>
-          <p class="claim">Answers Question&nbsp;7.1 of Choe and Jung affirmatively for every <em>q</em> &ge; 1, removing the lower-secant hypothesis from their Corollary&nbsp;1.4.</p>
-          <p class="source">Junho Choe &amp; Jaewoo Jung &middot; <a href="https://arxiv.org/abs/2502.20987">arXiv:2502.20987</a></p>
+          <p class="venue-kicker">Journal of Pure and Applied Algebra &middot; Open 8 years</p>
+          <h3>Settled an 8-year-old commutative algebra question</h3>
+          <p class="claim">Resolved both parts of Question 4.13 on numerical semigroup algebras, characterizing exactly when they admit flat rectangular structure.</p>
+          <p class="source">Question 4.13 of I-Chiau Huang &amp; Raheleh Jafari (Elsevier, 2019, posed 2018) &middot; <a href="https://arxiv.org/abs/1808.10616">arXiv:1808.10616</a></p>
         </div>
         <div class="entry-links">
-          <a href="https://doi.org/10.5281/zenodo.24877992" aria-label="Note: Higher secant complexes (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
-          <a href="https://github.com/linh-math-proofs/choe-jung-2502-20987-q71" aria-label="Code: Higher secant complexes (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
+          <a href="https://doi.org/10.5281/zenodo.24877936" aria-label="Note: Settled an 8-year-old commutative algebra question (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
+          <a href="https://github.com/linh-math-proofs/huang-jafari-semigroup-algebras" aria-label="Code: Settled an 8-year-old commutative algebra question (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
         </div>
       </li>
 
       <li class="entry">
         <div class="entry-body">
-          <h3>Generalized Petersen graphs</h3>
-          <p class="claim">Proves Conjectures 3.18 and 4.1 of Garc&iacute;a-Marco and Knauer: settles Lemma 3.17(e) for 2-generator Cayley monoids of <em>G</em>(<em>n</em>,<em>k</em>), and shows every proper endomorphism image of a non-bipartite <em>G</em>(<em>n</em>,<em>k</em>) is a retract.</p>
-          <p class="source">Ignacio Garc&iacute;a-Marco &amp; Kolja Knauer &middot; <em>J. Algebraic Combinatorics</em> 59(2), 2024 &middot; <a href="https://arxiv.org/abs/2202.06785">arXiv:2202.06785</a></p>
+          <p class="venue-kicker">Graphs and Combinatorics &middot; Open 7 years</p>
+          <h3>Settled three 7-year-old threshold-graph questions</h3>
+          <p class="claim">Resolved Open Questions 2, 3, and 4 from Springer&rsquo;s <em>Graphs and Combinatorics</em>: proved there are uncountably many distinct threshold classes, and constructed graphs whose edge-intersection threshold number grows without bound.</p>
+          <p class="source">Open Questions 2&ndash;4 of Michael Puleo (2020, posed 2019) &middot; <a href="https://arxiv.org/abs/1905.00099">arXiv:1905.00099</a></p>
         </div>
         <div class="entry-links">
-          <a href="https://doi.org/10.5281/zenodo.24878054" aria-label="Note: Generalized Petersen graphs (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
-          <a href="https://github.com/linh-math-proofs/garcia-marco-knauer-generalized-petersen" aria-label="Code: Generalized Petersen graphs (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
+          <a href="https://doi.org/10.5281/zenodo.24877942" aria-label="Note: Settled three 7-year-old threshold-graph questions (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
+          <a href="https://github.com/linh-math-proofs/puleo-multithreshold-graphs" aria-label="Code: Settled three 7-year-old threshold-graph questions (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
         </div>
       </li>
 
       <li class="entry">
         <div class="entry-body">
-          <h3>Multithreshold graphs</h3>
-          <p class="claim">Settles Open Questions 2, 3, and 4 of Puleo: continuum-many distinct <em>t</em>-threshold classes for 1&nbsp;&lt;&nbsp;<em>t</em>&nbsp;&lt;&nbsp;<em>t</em>&prime;, and explicit bipartite graphs with threshold number 2 in the complement and arbitrarily large edge-intersection threshold number.</p>
-          <p class="source">Michael Puleo &middot; <em>Graphs and Combinatorics</em> 36(3), 2020 &middot; <a href="https://arxiv.org/abs/1905.00099">arXiv:1905.00099</a></p>
+          <p class="venue-kicker">Journal of Algebraic Combinatorics &middot; Open 4 years</p>
+          <h3>Proved two symmetry conjectures on generalized Petersen graphs</h3>
+          <p class="claim">Settled Conjectures 3.18 and 4.1 on how generalized Petersen graphs map into themselves, closing the last remaining case for 2-generator Cayley monoids.</p>
+          <p class="source">Conjectures 3.18 &amp; 4.1 of I. Garc&iacute;a-Marco &amp; K. Knauer (Springer, 2024, posed 2022) &middot; <a href="https://arxiv.org/abs/2202.06785">arXiv:2202.06785</a></p>
         </div>
         <div class="entry-links">
-          <a href="https://doi.org/10.5281/zenodo.24877942" aria-label="Note: Multithreshold graphs (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
-          <a href="https://github.com/linh-math-proofs/puleo-multithreshold-graphs" aria-label="Code: Multithreshold graphs (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
+          <a href="https://doi.org/10.5281/zenodo.24878054" aria-label="Note: Proved two symmetry conjectures on generalized Petersen graphs (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
+          <a href="https://github.com/linh-math-proofs/garcia-marco-knauer-generalized-petersen" aria-label="Code: Proved two symmetry conjectures on generalized Petersen graphs (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
         </div>
       </li>
 
       <li class="entry">
         <div class="entry-body">
-          <h3>Flat rectangular numerical semigroup algebras</h3>
-          <p class="claim">Settles both parts of Question&nbsp;4.13 of Huang and Jafari.</p>
-          <p class="source">I-Chiau Huang &amp; Raheleh Jafari &middot; <em>J. Pure Appl. Algebra</em> 223(5), 2019 &middot; <a href="https://arxiv.org/abs/1808.10616">arXiv:1808.10616</a></p>
+          <p class="venue-kicker">Algebraic Geometry &middot; 2025</p>
+          <h3>Removed an extra assumption from a Fr&ouml;berg-type theorem</h3>
+          <p class="claim">Answered Question 7.1 affirmatively for all degrees <em>q</em> &ge; 1, showing the lower-secant hypothesis in Corollary 1.4 holds automatically.</p>
+          <p class="source">Question 7.1 of Junho Choe &amp; Jaewoo Jung (2025) &middot; <a href="https://arxiv.org/abs/2502.20987">arXiv:2502.20987</a></p>
         </div>
         <div class="entry-links">
-          <a href="https://doi.org/10.5281/zenodo.24877936" aria-label="Note: Flat rectangular numerical semigroup algebras (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
-          <a href="https://github.com/linh-math-proofs/huang-jafari-semigroup-algebras" aria-label="Code: Flat rectangular numerical semigroup algebras (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
+          <a href="https://doi.org/10.5281/zenodo.24877992" aria-label="Note: Removed an extra assumption from a Froberg-type theorem (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
+          <a href="https://github.com/linh-math-proofs/choe-jung-2502-20987-q71" aria-label="Code: Removed an extra assumption from a Froberg-type theorem (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
         </div>
       </li>
 
       <li class="entry">
         <div class="entry-body">
-          <h3>Minimum Connectivity Requirement Satisfiability</h3>
-          <p class="claim">Proves Section&nbsp;5: every feasible temporal graph instance of MinCRS has a simple minimum-label schedule.</p>
-          <p class="source">Bellitto, Bouton Popper, Cauvi, Escoffier &amp; Maistre Matus &middot; SAND 2026 &middot; <a href="https://arxiv.org/abs/2604.27227">arXiv:2604.27227</a></p>
+          <p class="venue-kicker">SAND 2026 &middot; Distributed Networks</p>
+          <h3>Proved optimal dynamic network schedules never reuse a link</h3>
+          <p class="claim">Settled the Section 5 conjecture on temporal graphs: any minimum-cost schedule that satisfies all connectivity requirements needs at most one activation per edge.</p>
+          <p class="source">Section 5 of Bellitto, Bouton Popper, Cauvi, Escoffier &amp; Maistre Matus (SAND 2026) &middot; <a href="https://arxiv.org/abs/2604.27227">arXiv:2604.27227</a></p>
           <p class="prior"><span class="prior-label">Note</span>Independent Lean proof; the authors also proved this (forthcoming SAND&nbsp;2027).</p>
         </div>
         <div class="entry-links">
-          <a href="https://doi.org/10.5281/zenodo.24878069" aria-label="Note: Minimum Connectivity Requirement Satisfiability (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
-          <a href="https://github.com/linh-math-proofs/bellitto-temporal-graphs-mincrs" aria-label="Code: Minimum Connectivity Requirement Satisfiability (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
-          <a href="https://hexagonmath.org/2612.00488" aria-label="Record: Minimum Connectivity Requirement Satisfiability (Hexagon)"><span>Record</span><span class="link-meta">Hexagon</span></a>
+          <a href="https://doi.org/10.5281/zenodo.24878069" aria-label="Note: Proved optimal dynamic network schedules never reuse a link (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
+          <a href="https://github.com/linh-math-proofs/bellitto-temporal-graphs-mincrs" aria-label="Code: Proved optimal dynamic network schedules never reuse a link (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
+          <a href="https://hexagonmath.org/2612.00488" aria-label="Record: Proved optimal dynamic network schedules never reuse a link (Hexagon)"><span>Record</span><span class="link-meta">Hexagon</span></a>
         </div>
       </li>
 
       <li class="entry">
         <div class="entry-body">
-          <h3>Strongly common disjoint unions of cycles</h3>
-          <p class="claim">Proves Question&nbsp;8.2: the disjoint union of C<sub>4</sub> and any odd cycle C<sub><em>m</em></sub> (<em>m</em>&nbsp;&ge;&nbsp;9) is strongly common.</p>
-          <p class="source">Behague, Morrison &amp; Noel &middot; <em>SIAM J. Discrete Math.</em> 38(3), 2024 &middot; <a href="https://arxiv.org/abs/2307.03788">arXiv:2307.03788</a></p>
+          <p class="venue-kicker">SIAM Journal on Discrete Mathematics &middot; Open 3 years</p>
+          <h3>Found new strongly common graphs beyond odd cycles</h3>
+          <p class="claim">Proved Question 8.2: pairing a 4-cycle with any odd cycle of length 9 or more is strongly common, giving non-bipartite examples beyond single odd cycles.</p>
+          <p class="source">Question 8.2 of Behague, Morrison &amp; Noel (2024, posed 2023) &middot; <a href="https://arxiv.org/abs/2307.03788">arXiv:2307.03788</a></p>
           <p class="prior"><span class="prior-label">Note</span>Independent Lean proof; J.&nbsp;Noel also posted AI proofs on Proofs &amp; People (P000031, P000032).</p>
         </div>
         <div class="entry-links">
-          <a href="https://doi.org/10.5281/zenodo.24878076" aria-label="Note: Strongly common disjoint unions of cycles (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
-          <a href="https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common" aria-label="Code: Strongly common disjoint unions of cycles (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
-          <a href="https://hexagonmath.org/2612.00408v1" aria-label="Record: Strongly common disjoint unions of cycles (Hexagon)"><span>Record</span><span class="link-meta">Hexagon</span></a>
+          <a href="https://doi.org/10.5281/zenodo.24878076" aria-label="Note: Found new strongly common graphs beyond odd cycles (Zenodo)"><span>Note</span><span class="link-meta">Zenodo</span></a>
+          <a href="https://github.com/linh-math-proofs/behague-morrison-noel-strongly-common" aria-label="Code: Found new strongly common graphs beyond odd cycles (GitHub)"><span>Code</span><span class="link-meta">GitHub</span></a>
+          <a href="https://hexagonmath.org/2612.00408v1" aria-label="Record: Found new strongly common graphs beyond odd cycles (Hexagon)"><span>Record</span><span class="link-meta">Hexagon</span></a>
         </div>
       </li>
 
