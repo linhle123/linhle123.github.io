@@ -435,6 +435,9 @@ main {
 .highlight:nth-child(3) { animation-delay: 75ms; }
 .highlight:nth-child(4) { animation-delay: 105ms; }
 .highlight:nth-child(5) { animation-delay: 130ms; }
+.highlight:nth-child(6) { animation-delay: 150ms; }
+.highlight:nth-child(7) { animation-delay: 170ms; }
+.highlight:nth-child(8) { animation-delay: 190ms; }
 
 @keyframes highlightIn {
   to {
